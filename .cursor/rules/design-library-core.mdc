@@ -1,0 +1,15 @@
+---
+description: Core conventions for the @design-library/core React component package
+alwaysApply: true
+---
+
+# Design library core
+
+- Package name: `@design-library/core`; public entry: `src/index.ts`
+- Stack: React, TypeScript, Tailwind v4, CVA, Storybook, tsup, Vitest
+- Style with Tailwind utilities only — no per-component `.css` files
+- Design tokens live in `src/styles/globals.css` under `@theme` (`primary-*`, `neutral-*`, `danger-*`)
+- Use `cn()` from `src/utils/cn.ts` for class merging
+- Use `cva()` for variant/size APIs; see `src/components/Button/buttonVariants.ts`
+- Never modify `dist/` or `node_modules/`
+- After component changes: run `npm run typecheck` and `npm run test`

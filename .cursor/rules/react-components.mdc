@@ -1,0 +1,15 @@
+---
+description: React component patterns for design-library components
+globs: src/components/**/*.tsx
+alwaysApply: false
+---
+
+# React component rules
+
+- Named exports only; barrel via `index.ts` in each component folder
+- Extend native element props (`ButtonHTMLAttributes`, `InputHTMLAttributes`, etc.)
+- Accept and merge `className` with `cn(variants({ ... }), className)`
+- Use `VariantProps<typeof variants>` for variant prop types
+- Children typed as `ReactNode` when required
+- Prefer accessible queries in tests: `getByRole("button", { name: "..." })`
+- Reference implementations: `@src/components/Button/Button.tsx`, `@src/components/Input/Input.tsx`

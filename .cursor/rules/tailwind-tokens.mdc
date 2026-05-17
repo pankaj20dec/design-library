@@ -1,0 +1,14 @@
+---
+description: Tailwind v4 and design token usage for styling
+globs: src/**/*.tsx, src/styles/**/*.css
+alwaysApply: false
+---
+
+# Tailwind & tokens
+
+- Global stylesheet: `src/styles/globals.css` with `@import "tailwindcss"` and `@theme { ... }`
+- Add new colors/fonts in `@theme` — they become utilities (`bg-primary-600`, `text-neutral-700`)
+- Use semantic token names, not raw hex in components
+- Focus states: `focus-visible:outline-*` on buttons; `focus:ring-[3px] focus:ring-primary-100` on inputs
+- Hover: use `hover:` with `disabled:` overrides; keep transitions `duration-150 ease-in-out`
+- Build outputs `dist/styles.css` — consumers import `@design-library/core/styles.css`
